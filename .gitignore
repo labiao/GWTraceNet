@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and packaging
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Project data, weights, and generated outputs
+data/
+greatwall_*/
+model_weights/
+lightning_logs/
+results/
+outputs/
+logs/
+wandb/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.onnx
